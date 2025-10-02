@@ -1,0 +1,22 @@
+# Entornos virtuales de Python
+venv/
+env/
+.mi_entorno/
+__pycache__/
+*.pyc
+
+# Archivos de configuración de VSCode
+.vscode/
+
+# Archivos de caché y temporales
+*.log
+*.tmp
+
+# Archivos de guardado de partida (JSON/YAML)
+*.json
+*.yaml
+*.yml
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
